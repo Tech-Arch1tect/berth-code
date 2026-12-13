@@ -262,7 +262,7 @@
   },
   "dependencies": {
     "axios": "^1.9.0",
-    "berth-api-client": "github:Tech-Arch1tect/berth-api-client#a57dfb3288bcd90e161b7fc29a8d949a0a6d04ee"
+    "berth-api-client": "github:Tech-Arch1tect/berth-api-client#98c50e27b41f1446cac5ef7cd913c90825a3adbf"
   },
   "devDependencies": {
     "@tanstack/react-query": "^5.79.0",
